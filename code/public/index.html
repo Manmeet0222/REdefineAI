@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#a78bfa" />
+    <title>REdefineAI — Premium AI Storytelling Platform</title>
+    <meta name="description" content="Transform your professional journey into compelling AI-generated stories." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              display: ['Space Grotesk', 'Inter', 'sans-serif'],
+            },
+            colors: {
+              frost: '#f6f8ff',
+              lavender: '#c4b5fd',
+              softpurple: '#a78bfa',
+              cyanlight: '#a5f3fc',
+            },
+            backdropBlur: { xs: '2px' },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'glow': 'glow 3s ease-in-out infinite',
+            },
+            keyframes: {
+              float: {
+                '0%,100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-12px)' },
+              },
+              glow: {
+                '0%,100%': { boxShadow: '0 0 20px rgba(167,139,250,0.3)' },
+                '50%': { boxShadow: '0 0 40px rgba(167,139,250,0.6)' },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      .font-display { font-family: 'Space Grotesk', sans-serif; }
+      .glass {
+        background: rgba(255,255,255,0.55);
+        backdrop-filter: blur(20px) saturate(180%);
+        -webkit-backdrop-filter: blur(20px) saturate(180%);
+        border: 1px solid rgba(255,255,255,0.7);
+        box-shadow: 0 8px 32px rgba(167,139,250,0.12);
+      }
+      .glass-dark {
+        background: rgba(30,27,75,0.55);
+        backdrop-filter: blur(20px) saturate(180%);
+        border: 1px solid rgba(165,180,252,0.15);
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .gradient-bg {
+        background: linear-gradient(135deg, #f6f8ff 0%, #ede9fe 50%, #ecfeff 100%);
+      }
+      .glow-border {
+        position: relative;
+      }
+      .glow-border::before {
+        content: '';
+        position: absolute; inset: -1px;
+        border-radius: inherit;
+        padding: 1px;
+        background: linear-gradient(135deg, #a78bfa, #a5f3fc);
+        -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+      }
+      .dark body, body.dark { background: #0f0a24; color: #e9e6ff; }
+      .dark .glass, body.dark .glass {
+        background: rgba(30,27,75,0.55);
+        border: 1px solid rgba(165,180,252,0.15);
+        color: #e9e6ff;
+      }
+      .dark .gradient-bg, body.dark .gradient-bg {
+        background: linear-gradient(135deg, #0f0a24 0%, #1e1b4b 50%, #0c4a6e 100%);
+      }
+      ::-webkit-scrollbar { width: 8px; height: 8px; }
+      ::-webkit-scrollbar-thumb { background: #c4b5fd; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <noscript>You need JavaScript to run REdefineAI.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
